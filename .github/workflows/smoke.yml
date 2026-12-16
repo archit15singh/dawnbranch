@@ -1,0 +1,23 @@
+name: Smoke
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  workflow:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.14'
+      - name: Build the tested SleepyToken revision
+        run: |
+          rustup update stable --no-self-update
+          cargo +stable install --locked --debug --git https://github.com/erkamyaman/sleepytoken.git --rev f4c0dcf3f9e653d78781fb91a091b48e1ff981d5 sleepytoken
+      - run: python tests/smoke.py -v
