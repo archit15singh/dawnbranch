@@ -1,0 +1,9 @@
+.local/
+dry-run.md
+*.json
+*.jsonl
+*.zst
+.env*
+__pycache__/
+.venv/
+.DS_Store
