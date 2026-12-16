@@ -1,6 +1,6 @@
 ---
 name: overnight
-description: Mine real Codex sessions with SleepyToken, choose up to three quota-aware engineering tasks, and rehearse local build, verification, push and merge. Use for overnight project selection or delivery dry runs.
+description: Use Dawnbranch to mine Codex sessions with SleepyToken, choose up to three quota-aware engineering tasks, and rehearse local build, verification, push and merge. Use for overnight project selection or delivery dry runs.
 ---
 
 Run from this skill directory with Python 3.14+ and Codex on PATH. Use SleepyToken from SLEEPYTOKEN_BIN, the project’s .local/sleepytoken or PATH, in that order.
